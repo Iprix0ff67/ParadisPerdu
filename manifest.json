@@ -3,339 +3,441 @@
   "mods": [
     {
       "name": "JP_Boat_Lancha_998_P.pak",
-      "version": "1.1",
-      "size": 8824898,
-      "sha256": "a8c4543a94bdb658126f3eadc688edf2d438a1c9b92d00c05a2a6027a2534118",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Boat_Lancha_998_P.pak"
+      "version": "1.0",
+      "size": 8851519,
+      "sha256": "1463c46ad5eac57154bf09e58f13c1d83e22d00280c5f0c747c60005262c2225"
+    },
+    {
+      "name": "JP_Boats50_P.pak",
+      "version": "1.0",
+      "size": 3014,
+      "sha256": "218710d110ad58871c6fb02fbf9eefb93d7f2cc81c55643d21c6c3ede08b3f41"
     },
     {
       "name": "JP_Car_Bron1_997_P.pak",
-      "version": "1.1",
-      "size": 14155116,
-      "sha256": "920d20291acc55a1b06fe8917d8cbc40a68fbb5e43f809bfe911801d7860f707",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Bron1_997_P.pak"
+      "version": "1.0",
+      "size": 24552488,
+      "sha256": "73a03ddd86b6b091b1feadf5cbfb8dd301a939ee554776a44adbd4c5857e3010"
     },
     {
       "name": "JP_Car_Bron1_998_P.pak",
-      "version": "1.1",
-      "size": 21202389,
-      "sha256": "5bad688aa229955286eb80d7ed83a92a97ac1059993da5810ac3c2a7525f3a22",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Bron1_998_P.pak"
+      "version": "1.0",
+      "size": 18072348,
+      "sha256": "c3f1d376d9b25c56c252f7be647a229732ab4a116780e89cf0f30408b4bb6eb9"
     },
     {
       "name": "JP_Car_Cama1_997_P.pak",
-      "version": "1.1",
-      "size": 9022283,
-      "sha256": "e814e88a1e999baff38c66b8266612d62c18b33995ed5ff12d624a160b55744b",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Cama1_997_P.pak"
+      "version": "1.0",
+      "size": 17793566,
+      "sha256": "774ca1ce372c354dd6d0c6742c1c08e6328393c8717a71b67fd4eb4eb704a712"
     },
     {
       "name": "JP_Car_Cama1_998_P.pak",
-      "version": "1.1",
-      "size": 8691954,
-      "sha256": "7a615ae9a9bb762d07c025938fd8e4294c4ab0e4ea83634ffa63a7deb44a89ac",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Cama1_998_P.pak"
+      "version": "1.0",
+      "size": 11296472,
+      "sha256": "78d1deb1410323e122adf8949c6f6d0d38f18aab8421fa62705e24fce9dbc479"
+    },
+    {
+      "name": "JP_Car_F150P_997_P.pak",
+      "version": "1.0",
+      "size": 30654335,
+      "sha256": "76d457992853f8604a6629cc5c948daf651752ddfebe0b4ad5d17d83ca7009cd"
     },
     {
       "name": "JP_Car_Glad1_997_P.pak",
-      "version": "1.1",
-      "size": 21072758,
-      "sha256": "9d138d8a6dad74ad0583bf5cc1e516fa1bcbd67defe728eff24be5fff10ba242",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Glad1_997_P.pak"
+      "version": "1.0",
+      "size": 20782179,
+      "sha256": "3ace4645b20554f907b68afc2a8cf09cdbaca0683014205a7d12eaa36babc5cf"
     },
     {
       "name": "JP_Car_Glad1_998_P.pak",
-      "version": "1.1",
-      "size": 29394379,
-      "sha256": "6e686e490977e4910009d9b67ba0e0378f16e3509f15e5c801ef84255a4d9c2c",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Glad1_998_P.pak"
+      "version": "1.0",
+      "size": 21566445,
+      "sha256": "74ff88c6e95127944734f88683f5af6c6e23bbc9d3ffc0101df4499f982bd67d"
+    },
+    {
+      "name": "JP_Car_Humv1_997_P.pak",
+      "version": "1.0",
+      "size": 32047452,
+      "sha256": "b6df9edf7ec8008aa1d4246ecaca2a97136c2b999b761817452416e7d12c4fee"
+    },
+    {
+      "name": "JP_Car_Humv1_998_P.pak",
+      "version": "1.0",
+      "size": 31238813,
+      "sha256": "357eb211adb4c3d3a25d7e14698a437556f7bb1f710380d5ba340c254ff17d65"
+    },
+    {
+      "name": "JP_Car_JPPKW_997_P.pak",
+      "version": "1.0",
+      "size": 89360744,
+      "sha256": "2f817cb83b04d08ced6600400b587a1f1d62fabfcd6f1aaca30341b97b3640e1"
+    },
+    {
+      "name": "JP_Car_JPRaptor_997_P.pak",
+      "version": "1.0",
+      "size": 60151326,
+      "sha256": "4477a8479c77cf1297184968806c90e7a01736a6066355e03bde17d681b3baa0"
+    },
+    {
+      "name": "JP_Car_JPSUW_997_P.pak",
+      "version": "1.0",
+      "size": 104929956,
+      "sha256": "c38be302e6982169901367db49d73b40f3a1ca633f1d58960dab551a49bf2ea2"
     },
     {
       "name": "JP_Car_Kerax_997_P.pak",
-      "version": "1.1",
+      "version": "1.0",
       "size": 18887397,
-      "sha256": "ed8f83575a27d469e786f0c473bd241a524ce44a4bcb488e2cc272a88350c3ca",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Kerax_997_P.pak"
+      "sha256": "ed8f83575a27d469e786f0c473bd241a524ce44a4bcb488e2cc272a88350c3ca"
     },
     {
       "name": "JP_Car_Kerax_998_P.pak",
-      "version": "1.1",
-      "size": 7019848,
-      "sha256": "d82e1194c2a593a572aca1e14a6afc72d244b09b7e02e6ca0b2fac36df9f7d2d",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Kerax_998_P.pak"
+      "version": "1.0",
+      "size": 6988292,
+      "sha256": "e2a3d4825ef5381e261213351cbd651a93483da7eae7e57569e1a3968845e785"
     },
     {
       "name": "JP_Car_Mona1_997_P.pak",
-      "version": "1.1",
-      "size": 17456198,
-      "sha256": "e1aadfc462656ad477bddb99787f2e95916914f4c13cf25dbffe19221fc6741d",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Mona1_997_P.pak"
+      "version": "1.0",
+      "size": 27545658,
+      "sha256": "ff9305c22759f428135f0f8e08ea2fc0a72248540adaae10c53899490da2b651"
     },
     {
       "name": "JP_Car_Mona1_998_P.pak",
-      "version": "1.1",
-      "size": 11275665,
-      "sha256": "016b7e47e4dbb3bb015a10240d523c59315acb97d45cff6074db59857e94b4de",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Mona1_998_P.pak"
+      "version": "1.0",
+      "size": 18100172,
+      "sha256": "4039d0a82a64bd28ee95aa6eb689fff176f889789e3b289bb278c9cc12d6e621"
+    },
+    {
+      "name": "JP_Car_MotorTrator_Sons_P.pak",
+      "version": "1.0",
+      "size": 1806423,
+      "sha256": "81ca24962a2aa9d7847fe7cbdf988bfb702d375518b19f06615985b77d49f6e9"
     },
     {
       "name": "JP_Car_SUV01_997_P.pak",
       "version": "1.0",
-      "size": 11648707,
-      "sha256": "6c2cf49a872b3215d0745ebfb9d1d9c509455f6fd70669ad875b632e6102b8f0",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_SUV01_997_P.pak"
+      "size": 11576353,
+      "sha256": "7f4852d4ff39ed5f7f14e3e1392323f66f82535d3fc9a70b46644796e5310b1b"
     },
     {
       "name": "JP_Car_SUV01_998_P.pak",
       "version": "1.0",
       "size": 20311164,
-      "sha256": "52a1a1ef03303932d51a335ff573532b9ef434b95b96f580102976098bb2fad0",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_SUV01_998_P.pak"
+      "sha256": "52a1a1ef03303932d51a335ff573532b9ef434b95b96f580102976098bb2fad0"
     },
     {
       "name": "JP_Car_Taco1_997_P.pak",
-      "version": "1.1",
-      "size": 14736739,
-      "sha256": "697ef4d7fcd5a7dc1a3f51b174560baa788628443a121790e32d31d81fc3033a",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Taco1_997_P.pak"
+      "version": "1.0",
+      "size": 13533457,
+      "sha256": "ad8d03a24f1cc6781bdd27a3f5097f117e6dff72bccf71981d6bf2abfebccfef"
     },
     {
       "name": "JP_Car_Taco1_998_P.pak",
-      "version": "1.1",
-      "size": 13584765,
-      "sha256": "2894e8efd65acbbff16746a5ccfb7c87b3a13ff549b4048bfb9d19752a71e8c4",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Taco1_998_P.pak"
+      "version": "1.0",
+      "size": 17854122,
+      "sha256": "38850d4ce9945a9ea89a8d65cebebb26d9df2c57c7591b7090a9f3886fa5c308"
     },
     {
       "name": "JP_Car_Terr1_997_P.pak",
-      "version": "1.1",
-      "size": 19707203,
-      "sha256": "d5b6bc8b5ffa901da40ba3cb7717d84f0037c5daa6b6057c754ae60297c1eb81",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Terr1_997_P.pak"
+      "version": "1.0",
+      "size": 19205083,
+      "sha256": "e78babe923a924f78b809ebc5a7a0046c5467d8277a0f6c613663f80101ceb9c"
     },
     {
       "name": "JP_Car_Terr1_998_P.pak",
-      "version": "1.1",
-      "size": 7797195,
-      "sha256": "d0cf85dcb6adb979ecf77df29a37c8b4e9d3dec7e93a90cba11a43f684b3faf8",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Terr1_998_P.pak"
+      "version": "1.0",
+      "size": 13830826,
+      "sha256": "c2a483354a0c5c6b49655b17147bc264f42c9bea10b00922446ba85ba508ef61"
     },
     {
       "name": "JP_Car_Tran1_997_P.pak",
-      "version": "1.1",
-      "size": 11017530,
-      "sha256": "5213d3ccb9a2de7a33cf37dbf0e7444ef1f5b42c0e862ae046c9705422dbec52",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Tran1_997_P.pak"
+      "version": "1.0",
+      "size": 12346268,
+      "sha256": "60784619dd502fee508cbf8ee640ceb5febc4c3b2215c73a312dfdf8670e70c1"
     },
     {
       "name": "JP_Car_Tran1_998_P.pak",
-      "version": "1.1",
-      "size": 14467696,
-      "sha256": "496ea4c007ec190920b490a4279fe27aee1c919de4a0ebe8f157b3f7f4b16636",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Tran1_998_P.pak"
+      "version": "1.0",
+      "size": 13283783,
+      "sha256": "53f092d9282f1ffb3ae1f53eb09cc77c6035bf5d8589057aca0b7437387fff7e"
+    },
+    {
+      "name": "JP_Car_Ural63_996_P.pak",
+      "version": "1.0",
+      "size": 12067588,
+      "sha256": "9a5d22af2e6650ff27bf2ee627595f84147c218e0315f83928f0cf28a7235407"
+    },
+    {
+      "name": "JP_Car_Ural63_997_P.pak",
+      "version": "1.0",
+      "size": 23384275,
+      "sha256": "c0d6d436851e1ca1ab14a881d60066472c42a792991460c71adf394a7fdf4da7"
+    },
+    {
+      "name": "JP_Car_Ural63_998_P.pak",
+      "version": "1.0",
+      "size": 26110978,
+      "sha256": "958cfa88c7a79d67dffedefbd5a88d403aa8ce60d55545456a70641153d9d0ab"
     },
     {
       "name": "JP_Car_Wago1_997_P.pak",
-      "version": "1.1",
-      "size": 20177884,
-      "sha256": "31ea20d8df52fec590c8350e57f5805805d1f60138eb041f85edaa6b81128368",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Wago1_997_P.pak"
+      "version": "1.0",
+      "size": 55484141,
+      "sha256": "ebdba0a8b52d5e19733cd2b983fbedd19224d124956596b3dcaf90eb62dde71c"
     },
     {
       "name": "JP_Car_Wago1_998_P.pak",
-      "version": "1.1",
-      "size": 7641484,
-      "sha256": "a48c647db0e86ce65469f6d1186fd82963a5f8d7f292618c4e68c71c99e99e69",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Wago1_998_P.pak"
+      "version": "1.0",
+      "size": 27433786,
+      "sha256": "e058c5ed10537ae8281d68478c27c08ce4f7676eeeb23f805025b6db8136b53c"
     },
     {
       "name": "JP_Car_Zil131_998_P.pak",
-      "version": "1.1",
-      "size": 5592134,
-      "sha256": "e2915f8720a6dbb1edccc32542c2116b376a03ad0930132b503eef714cacdcb8",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Car_Zil131_998_P.pak"
+      "version": "1.0",
+      "size": 5745239,
+      "sha256": "2ad7893bd7a9449bfde9ea8d279ccdd0182ba6288a1d4d42c0e2d833ea5910cb"
+    },
+    {
+      "name": "JP_Companion_K9_998_P.pak",
+      "version": "1.0",
+      "size": 78223001,
+      "sha256": "d37e67a3724f3c53f13a5a76b296f4213a09bf6385cf68a9002638d754aaba88"
+    },
+    {
+      "name": "JP_Companion_Mercenary_P.pak",
+      "version": "1.0",
+      "size": 958881,
+      "sha256": "3899a4fc5d2b4078f0a14df18f20d9fde6c0c39616fab4e0def52d30a2380894"
+    },
+    {
+      "name": "JP_Craft_Builder_Lite_P.pak",
+      "version": "1.0",
+      "size": 2535264,
+      "sha256": "9e2b43e2b91ce923a16d7778bd3851193ca18307937dc7bc0c0ec1ff485485fb"
+    },
+    {
+      "name": "JP_Firearm_F357_998_P.pak",
+      "version": "1.0",
+      "size": 5463568,
+      "sha256": "bffcad4768bb79466ceec301ab1b195106ad102e7a9688a11594389b5088d2e3"
+    },
+    {
+      "name": "JP_Firearm_FN57_998_P.pak",
+      "version": "1.0",
+      "size": 4228706,
+      "sha256": "c5597875960612ebba24c11872c1ac3884acd07b61ffce832ae62bab55865ef0"
     },
     {
       "name": "JP_Firearm_HBDG_998_P.pak",
-      "version": "1.1",
-      "size": 56791278,
-      "sha256": "03a5e60888573d3131170cc9bcf3be09860d9ea8775a072c66e9eae6f6952ebd",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Firearm_HBDG_998_P.pak"
+      "version": "1.0",
+      "size": 32727553,
+      "sha256": "39493d93bfc0d6ab9ca7f5e80d6067ff5d8c831c8eaabd26e280a45cc837f087"
     },
     {
       "name": "JP_Firearm_LVOA_C_997_P.pak",
-      "version": "1.1",
-      "size": 13568998,
-      "sha256": "9b309ce6f91be6140db47f3aa537332fea7fc0d1005c1f8d25c170d1e086dbea",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Firearm_LVOA_C_997_P.pak"
+      "version": "1.0",
+      "size": 30257595,
+      "sha256": "77b5a24d0f4bcfd51dcd7a9f9fceb48e8b99b715bda4bcb6a2bbad471cc0a26d"
+    },
+    {
+      "name": "JP_Firearm_Mag_J308_998_P.pak",
+      "version": "1.0",
+      "size": 1876433,
+      "sha256": "b1b02541d9f5d3ff7393e92731173686985209b00e7d77d7b471bd2009002025"
     },
     {
       "name": "JP_Firearm_MDRX_998_P.pak",
-      "version": "1.1",
-      "size": 24977294,
-      "sha256": "3f77d86f67a88a5fcddfe820e875be579fd1ec715bf8d2df52f577d775fca16d",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Firearm_MDRX_998_P.pak"
+      "version": "1.0",
+      "size": 18215729,
+      "sha256": "8e3b9ffeb75bde9256ea4064309f12457474667e311b0eb9c6803ab728287665"
     },
     {
       "name": "JP_Firearm_MK14_998_P.pak",
-      "version": "1.1",
-      "size": 10278543,
-      "sha256": "7fc1dc73856fe3f42a82bb1d32b66abf8f7af5508290aab6bce3d6e373d096b1",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Firearm_MK14_998_P.pak"
+      "version": "1.0",
+      "size": 31711704,
+      "sha256": "f172db50528c1ff2d08ad3d436a31e5f7729d2404044137eef33d73195a8c6eb"
     },
     {
       "name": "JP_Firearm_MKRVal_998_P.pak",
-      "version": "1.1",
-      "size": 3101951,
-      "sha256": "0ae7fd34185b2f88ce3487d7caf55a50c4c70f02cefb776c5e5f253a52e88756",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Firearm_MKRVal_998_P.pak"
+      "version": "1.0",
+      "size": 696245,
+      "sha256": "e0a9d6027abd291d698c56b557d5364f6589b924e495720a930c4522413397fc"
     },
     {
-      "name": "JP_Firearm_SKW338_998_P.pak",
-      "version": "1.1",
-      "size": 31496417,
-      "sha256": "2146ab4214f468152ef7756b176e41e48e54e7d58b60982324fd8e01c41aad7a",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Firearm_SKW338_998_P.pak"
+      "name": "JP_Firearm_PH56_998_P.pak",
+      "version": "1.0",
+      "size": 38427203,
+      "sha256": "77ea758c9e95a4d242fd45c781d76fb9e2a43be56bd9080911e634ab4dcecd58"
+    },
+    {
+      "name": "JP_Firearm_PP1901_998_P.pak",
+      "version": "1.0",
+      "size": 7660647,
+      "sha256": "c8a3eebccfad5d3ff5fd0cd5688c674d6dcd4c9564e09e978470a8d793e266d2"
+    },
+    {
+      "name": "JP_Firearm_RD704_998_P.pak",
+      "version": "1.0",
+      "size": 2511128,
+      "sha256": "79a085eb670cce28a88278388550cdb64677901a6758fe71708222a944cef7fb"
     },
     {
       "name": "JP_Firearm_SMCX_998_P.pak",
-      "version": "1.1",
-      "size": 29690118,
-      "sha256": "fc7c791cd72f78906b0ba18fa8f054ec8e7a18afe3edcfea72ce4a999aba64fa",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Firearm_SMCX_998_P.pak"
+      "version": "1.0",
+      "size": 38650375,
+      "sha256": "336e69183c55e7f3c94e7c8044fb636e3b65a9e75afbe70a1663c9f8ceba2d87"
+    },
+    {
+      "name": "JP_Firearm_SR25T_998_P.pak",
+      "version": "1.0",
+      "size": 10026710,
+      "sha256": "fd5328128f87e9bb4e867673ce34423bf5aec3ea57c773b2db2480e06c798707"
+    },
+    {
+      "name": "JP_Firearm_Supp_DMR_998_P.pak",
+      "version": "1.0",
+      "size": 1286120,
+      "sha256": "eaa25db9d79932b8fa407d2443281735eacd32ece362fb888f3c91d5a47adb4a"
     },
     {
       "name": "JP_Firearm_UMPTC_998_P.pak",
-      "version": "1.1",
-      "size": 4061954,
-      "sha256": "1c9e75f71de57f4bfd458ce5e9b94df17a3d49ad069fa2d9e67169c6ab439008",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Firearm_UMPTC_998_P.pak"
+      "version": "1.0",
+      "size": 921814,
+      "sha256": "e79677491fdfad177c5d6ae201c03620f12799bfa9d9c62c27a36da9d4be3be7"
+    },
+    {
+      "name": "JP_Firearm_Update_Weapons_999_P.pak",
+      "version": "1.0",
+      "size": 157853,
+      "sha256": "a623e1de4423dc0ca15c993048f8cb4c154bdbf5b358d9a03da5ed34dfc3b02a"
+    },
+    {
+      "name": "JP_Firearm_Vector_998_P.pak",
+      "version": "1.0",
+      "size": 26646063,
+      "sha256": "0c1948729b162b06d99e4acede0c22c5d0271a47d492310017ffe351528d20ec"
+    },
+    {
+      "name": "JP_Firearm_XMJ_998_P.pak",
+      "version": "1.0",
+      "size": 11258860,
+      "sha256": "7e8473e9a719d6226a61bf9fac01b74d0264adce36fcc52e6569b651138ed59b"
     },
     {
       "name": "JP_Heli_BellUH1_998_P.pak",
-      "version": "1.1",
-      "size": 13798302,
-      "sha256": "c340c1701301faaf8208ddde7f2d3021ba3926673b3e45eea61f5fa75f8000de",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Heli_BellUH1_998_P.pak"
+      "version": "1.0",
+      "size": 32741570,
+      "sha256": "04bc59c1076f1cc575244eb72561d0195057d16124e6e53677ba2386123a4098"
     },
     {
       "name": "JP_Heli_Gazelle2_998_P.pak",
       "version": "1.0",
-      "size": 19464900,
-      "sha256": "29b0801b0656772568f377ac418b61527247411d5238de2a1d9e0e0afd50b8a5",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Heli_Gazelle2_998_P.pak"
+      "size": 28203284,
+      "sha256": "dabbb529c9c2bd4b95820bd5179d59f313781e214ab14172eb124e0f00ba2498"
     },
     {
       "name": "JP_Heli_Gazelle_998_P.pak",
-      "version": "1.1",
-      "size": 16825676,
-      "sha256": "74188622378ebb48f2c86f1dd04db2a48d73165d9a02352bbfec38698705c690",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Heli_Gazelle_998_P.pak"
+      "version": "1.0",
+      "size": 23396232,
+      "sha256": "c5374287310961b68bf1586b3ddb152bdce0f51fc647e277d8f17d4db83a2f7c"
+    },
+    {
+      "name": "JP_Heli_HV3_998_P.pak",
+      "version": "1.0",
+      "size": 26762560,
+      "sha256": "c12db243017fd6d1b2b27b2d8120df2e8ad34b3b89c078aee2a9fc048aefea74"
     },
     {
       "name": "JP_Heli_MD500_998_P.pak",
-      "version": "1.1",
-      "size": 21330792,
-      "sha256": "53612bdf569e338ac615187ad28ed827e375fd1bc4c8842c478f5b5eaba5ea14",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Heli_MD500_998_P.pak"
+      "version": "1.0",
+      "size": 26923781,
+      "sha256": "fecfc67831b7b34d3b89867fe0723f44795ee21ed11fc73e83944b31d5f655f1"
     },
     {
       "name": "JP_Heli_MH6_998_P.pak",
-      "version": "1.1",
-      "size": 9731828,
-      "sha256": "f733d6c5d1fbed139ec62689bb6116eaa5ab7d962c9b00c4356702564ad10cfa",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Heli_MH6_998_P.pak"
+      "version": "1.0",
+      "size": 42250297,
+      "sha256": "628b2bfab078b262c785d3c150f4b39b394abf2f3b54ca1e718352221226df6f"
+    },
+    {
+      "name": "JP_Heli_V22_998_P.pak",
+      "version": "1.0",
+      "size": 79041864,
+      "sha256": "67de80fbff6b2dbca432932adea56bc121ea6694b74bc00466bdb8c4151b4af5"
     },
     {
       "name": "JP_Horse_2.0_sem_Manta_Marrom_P.pak",
-      "version": "1.1",
-      "size": 21979823,
-      "sha256": "977f06962028c0f89c221e63cddb49ef5a9193cc7c8848f086f2fedebeaa022d",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Horse_2.0_sem_Manta_Marrom_P.pak"
+      "version": "1.0",
+      "size": 21979820,
+      "sha256": "61b2d7fd8af6677e9a0997d2875495f8338a5d7362ed3b674c6c986eba055f35"
     },
     {
       "name": "JP_ItemData_996_P.pak",
       "version": "1.0",
-      "size": 353902,
-      "sha256": "a3ecd810d90bbe49e133364da43cbf42cc2e60f676f6810d761cf94e8762dd18",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_ItemData_996_P.pak"
+      "size": 357959,
+      "sha256": "81125bf9439912e099277db10acdcf60e3244bc0995ea55d842d1567c6494b99"
     },
     {
-      "name": "JP_MiniMap_2.0_997_P.pak",
+      "name": "JP_MiniMap_3.0_997_P.pak",
       "version": "1.0",
-      "size": 79106,
-      "sha256": "d154adb4cd4cb0605cc473d7e5e95c53ddc889598d915999f8af6e95cb8034fe",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_MiniMap_2.0_997_P.pak"
+      "size": 5576819,
+      "sha256": "fd9b234d74cdb64fe37a6ee7a613e769c4a90e3c287e6686d713fef3aed69c8d"
     },
     {
-      "name": "JP_MotorTrator_Sons_P.pak",
-      "version": "1.1",
-      "size": 1806423,
-      "sha256": "81ca24962a2aa9d7847fe7cbdf988bfb702d375518b19f06615985b77d49f6e9",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_MotorTrator_Sons_P.pak"
+      "name": "JP_Moto_CBR_997_P.pak",
+      "version": "1.0",
+      "size": 20695272,
+      "sha256": "a7e4d9918f7c220bba88ed8caa837a914217960e17c97d2a55084d9ed19386ec"
+    },
+    {
+      "name": "JP_Moto_Harley_998_P.pak",
+      "version": "1.0",
+      "size": 16130219,
+      "sha256": "dedf5105bf33dbc9934b71a0e1b3e3109a0d6b28f8143458de39eeac4f955f87"
+    },
+    {
+      "name": "JP_Moto_R1200_997_P.pak",
+      "version": "1.0",
+      "size": 9382700,
+      "sha256": "4234a2ad901461fde737c551c8e2a46197e4b798644ce54065f9efb56ac43686"
     },
     {
       "name": "JP_Plane_Macchi_998_P.pak",
       "version": "1.0",
-      "size": 16820438,
-      "sha256": "1d35b1048fca59fb2ce1359518da4d5e61ace04e0e87c1a094e34cb7a9bcc9d7",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Plane_Macchi_998_P.pak"
+      "size": 17987961,
+      "sha256": "aa47de03aefd8d5097568956939d75fa7a7f4859c8fc8085250347ac546304bc"
     },
     {
-      "name": "JP_Plane_MarineWW2_P.pak",
-      "version": "1.1",
-      "size": 7815885,
-      "sha256": "5ab70f182f027d8d3bcdf6afdc840f6ead1e25359ccf3f67ddf7842e1f26efb2",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Plane_MarineWW2_P.pak"
-    },
-    {
-      "name": "JP_Plane_Monoplano_B_P.pak",
-      "version": "1.1",
-      "size": 3419714,
-      "sha256": "6b931229ded676dd30db9567cac6ee1d303a708bbb4ca605d86d886fc25052d7",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Plane_Monoplano_B_P.pak"
-    },
-    {
-      "name": "JP_Plane_Monoplano_C_P.pak",
-      "version": "1.1",
-      "size": 13345,
-      "sha256": "cf51ed860a77c3cbd1b99610d563bb6a9fcf06aff344e7420e632fc431a050d8",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Plane_Monoplano_C_P.pak"
+      "name": "JP_Plane_P51_998_P.pak",
+      "version": "1.0",
+      "size": 23776956,
+      "sha256": "b118b65d893958822828fab66f5a402e06d8f6ca155a533d94e9ced45dfe159a"
     },
     {
       "name": "JP_Pose_P.pak",
-      "version": "1.1",
+      "version": "1.0",
       "size": 70006,
-      "sha256": "ff1049c7dca619670c705fa73a6e232b5407e46d88eaf5f81bf82ec988747604",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Pose_P.pak"
+      "sha256": "ff1049c7dca619670c705fa73a6e232b5407e46d88eaf5f81bf82ec988747604"
     },
     {
       "name": "JP_RagerSkeleton_997_P.pak",
-      "version": "1.1",
+      "version": "1.0",
       "size": 3791,
-      "sha256": "c1b47003f8305cf4dff7f9e06d5f8c2ea02e0a531806bc8bfd38f5c854bc5b0d",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_RagerSkeleton_997_P.pak"
+      "sha256": "c1b47003f8305cf4dff7f9e06d5f8c2ea02e0a531806bc8bfd38f5c854bc5b0d"
     },
     {
-      "name": "JP_Registro_PARADISPERDU_999_P.pak",
-      "version": "1.1",
-      "size": 7889808,
-      "sha256": "d1f95f8fa2637785b9ac0a1e58575121aa376b994e4cfd550c9dd6ddf6a66486",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Registro_PARADISPERDU_999_P.pak"
+      "name": "JP_Registro_999_P.pak",
+      "version": "1.0",
+      "size": 7729460,
+      "sha256": "4e97f6e8754072d64163371a4f485ebdda3a389ae5c527919feca830d1514bb3"
     },
     {
       "name": "JP_Sirene_990_P.pak",
       "version": "1.0",
       "size": 1013614,
-      "sha256": "ee49e197798b3ea6500dfe811ee364c5e54242e9ef87d2013a166febcbcb1c89",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Sirene_990_P.pak"
-    },
-    {
-      "name": "JP_Veiculos_998_P.pak",
-      "version": "1.1",
-      "size": 216152,
-      "sha256": "2836930718bacd3bfef683adcb0581d925c87d9ab9bfd47500e3a5255894cc52",
-      "url": "https://github.com/Iprix0ff67/ParadisPerdu/releases/download/mods/JP_Veiculos_998_P.pak"
+      "sha256": "ee49e197798b3ea6500dfe811ee364c5e54242e9ef87d2013a166febcbcb1c89"
     }
   ]
 }
